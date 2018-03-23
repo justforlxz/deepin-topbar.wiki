@@ -9,7 +9,7 @@ Uses who use deepin are very simple, I have provided PPA.
 ```
 sudo apt update && sudo apt install dirmngr
 
-sudo tee /etc/apt/sources.list/deepin-topbar.list <<< "deb [arch=amd64] https://packages.mkacg.com panda main"
+sudo tee /etc/apt/sources.list.d/deepin-topbar.list <<< "deb [arch=amd64] https://packages.mkacg.com panda main"
 
 sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 3BBF73EE77F2FB2A
 
